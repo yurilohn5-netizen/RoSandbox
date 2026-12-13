@@ -1,4 +1,4 @@
-![Capa RoSandbox](capa.jpg)
+![Capa RoSandbox](capaRoSandbox.jpg)
 
 # RoSandbox
 
